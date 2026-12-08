@@ -1,0 +1,94 @@
+:root {
+  color-scheme: dark;
+  --background: #101310;
+  --ink: #f4f1e8;
+  --muted: #b5bfb5;
+  --line: #39453c;
+  --gold: #d9b978;
+  --gold-light: #f4d9a2;
+  --on-gold: #211a0d;
+  --edge: clamp(1.25rem, 5vw, 2rem);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--ink);
+  font: 1.075rem / 1.55 system-ui, sans-serif;
+}
+
+.page {
+  inline-size: min(100% - var(--edge) * 2, 34rem);
+  margin-inline: auto;
+  padding-block: clamp(2.5rem, 12vh, 7rem) 4rem;
+}
+
+.app-icon {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+}
+
+h1, h2, p { margin: 0; }
+
+h1 {
+  margin-block: 1.3rem 1rem;
+  font-size: clamp(2.75rem, 8vw, 4rem);
+  font-weight: 720;
+  letter-spacing: -0.055em;
+  line-height: 1;
+}
+
+p { max-inline-size: 47ch; }
+
+.email {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 3rem;
+  max-inline-size: 100%;
+  margin-block: 1.4rem 1rem;
+  padding: 0.6rem 1.05rem;
+  border-radius: 0.45rem;
+  background: var(--gold);
+  color: var(--on-gold);
+  font-weight: 680;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.email:hover { background: var(--gold-light); }
+
+:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 4px;
+}
+
+.contact-note, details p { color: var(--muted); }
+.contact-note { font-size: 1rem; }
+
+.questions { margin-block-start: clamp(2.75rem, 8vw, 4.5rem); }
+
+h2 {
+  margin-block-end: 0.65rem;
+  font-size: 1.45rem;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+details { border-block-end: 1px solid var(--line); }
+
+summary {
+  padding-block: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+summary::marker { color: var(--muted); }
+summary:hover { color: var(--gold-light); }
+
+details p {
+  margin-inline-start: 1.25rem;
+  padding-block-end: 1rem;
+}
