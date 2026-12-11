@@ -11,7 +11,9 @@ El código de la app vive en otro repositorio:
 
 ```
 dist/index.html      la página de soporte (contacto + preguntas frecuentes)
-dist/privacidad.html la política de privacidad que pide Google Play
+dist/privacidad.html la política de privacidad (castellano)
+dist/privacitat.html  la política de privacidad (català)
+dist/privacy.html     la política de privacidad (English)
 dist/styles.css    los estilos
 dist/icon.png      el icono de la app, usado como favicon y cabecera
 .openai/hosting.json  configuración del despliegue
@@ -19,8 +21,8 @@ dist/icon.png      el icono de la app, usado como favicon y cabecera
 
 La página ofrece el correo de contacto `flixvoley@gmail.com` y cuatro preguntas
 frecuentes: el código de acceso que no llega, no poder unirse a un equipo, no ver
-el calendario o la votación, y cómo dar de alta un club. Está en español
-(`lang="es"`), a diferencia de la app, que está en español, catalán e inglés.
+el calendario o la votación, y cómo dar de alta un club. Está en español (`lang="es"`). La política de privacidad sí está en los tres
+idiomas de la app: español, catalán e inglés, enlazados entre sí.
 
 ## Despliegue
 
@@ -31,6 +33,7 @@ que sirve el directorio `dist/` en cada push a `main`. La URL publica es:
 
 - Pagina de soporte: `https://fullbusterz.github.io/VoleyRating-support-site/`
 - Politica de privacidad: `https://fullbusterz.github.io/VoleyRating-support-site/privacidad.html`
+  (tambien `privacitat.html` en catala y `privacy.html` en ingles; les tres s'enllacen entre si)
 
 Son las dos URL que piden Google Play y App Store. Por eso el repositorio es
 publico: Pages no sirve repositorios privados en cuentas personales.
