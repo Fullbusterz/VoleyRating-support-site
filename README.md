@@ -24,22 +24,25 @@ el calendario o la votación, y cómo dar de alta un club. Está en español
 
 ## Despliegue
 
-Se publica en **OpenAI hosting**, no en GitHub Pages: por eso este repositorio
-puede ser privado sin que la web deje de estar accesible. La configuración es
-`.openai/hosting.json`, que sirve el directorio `dist` del proyecto
-`appgprj_6b1539e5bb9c8191882b108bfb45d96b`.
+Se publica en **GitHub Pages** con el flujo de trabajo `.github/workflows/pages.yml`,
+que sirve el directorio `dist/` en cada push a `main`. La URL publica es:
 
-Para editar la página: cambiar el HTML o el CSS de `dist/` y volver a desplegar.
-No hay paso de compilación que ejecutar antes.
+**https://fullbusterz.github.io/VoleyRating-support-site/**
+
+- Pagina de soporte: `https://fullbusterz.github.io/VoleyRating-support-site/`
+- Politica de privacidad: `https://fullbusterz.github.io/VoleyRating-support-site/privacidad.html`
+
+Son las dos URL que piden Google Play y App Store. Por eso el repositorio es
+publico: Pages no sirve repositorios privados en cuentas personales.
+
+El proyecto de OpenAI hosting (`.openai/hosting.json`, `appgprj_6b1539e5bb9c8191882b108bfb45d96b`)
+se conserva por si se quiere volver a usar, pero no es el despliegue vigente.
+
+Para editar la pagina: cambiar el HTML o el CSS de `dist/` y hacer push. No hay
+paso de compilacion que ejecutar antes.
 
 ## Pendiente
 
-- **La URL pública no está anotada aquí.** Conviene añadirla a este README en
-  cuanto se confirme, porque las fichas de App Store y Google Play la piden como
-  URL de soporte y hoy figura como pendiente en la documentación de publicación.
-- **La política de privacidad ya está escrita** en `dist/privacidad.html`, con
-  enlace desde la página de soporte. Falta **volver a desplegar** para que exista
-  en la web: hasta entonces su URL no se puede dar de alta en Google Play.
 - **Queda decidir dos cosas del texto:** si se identifica al responsable del
   tratamiento con nombre y apellidos, que es lo que pide el RGPD y hoy solo
   figura como «un proyecto personal», y si se mantiene la edad mínima de 14 años.
