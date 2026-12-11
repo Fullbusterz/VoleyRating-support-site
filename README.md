@@ -10,7 +10,8 @@ El código de la app vive en otro repositorio:
 ## Qué contiene
 
 ```
-dist/index.html    la página entera (contacto + preguntas frecuentes)
+dist/index.html      la página de soporte (contacto + preguntas frecuentes)
+dist/privacidad.html la política de privacidad que pide Google Play
 dist/styles.css    los estilos
 dist/icon.png      el icono de la app, usado como favicon y cabecera
 .openai/hosting.json  configuración del despliegue
@@ -36,6 +37,12 @@ No hay paso de compilación que ejecutar antes.
 - **La URL pública no está anotada aquí.** Conviene añadirla a este README en
   cuanto se confirme, porque las fichas de App Store y Google Play la piden como
   URL de soporte y hoy figura como pendiente en la documentación de publicación.
-- **Falta la política de privacidad.** Google Play la exige en una página
-  accesible sin iniciar sesión, de lectura pública y que no sea un PDF; esta
-  página es el sitio natural para alojarla, y todavía no la incluye.
+- **La política de privacidad ya está escrita** en `dist/privacidad.html`, con
+  enlace desde la página de soporte. Falta **volver a desplegar** para que exista
+  en la web: hasta entonces su URL no se puede dar de alta en Google Play.
+- **Queda decidir dos cosas del texto:** si se identifica al responsable del
+  tratamiento con nombre y apellidos, que es lo que pide el RGPD y hoy solo
+  figura como «un proyecto personal», y si se mantiene la edad mínima de 14 años.
+- **La app todavía no permite borrar la cuenta desde dentro.** La política ofrece
+  la vía por correo, pero Google Play exige además la opción dentro de la app
+  para cualquier app que permita crear cuenta.

@@ -92,3 +92,34 @@ details p {
   margin-inline-start: 1.25rem;
   padding-block-end: 1rem;
 }
+
+.legal { margin-block-start: clamp(2rem, 6vw, 3rem); }
+.legal h2 { margin-block-end: 0.55rem; }
+.legal p + p { margin-block-start: 0.8rem; }
+
+.legal ul {
+  margin-block: 0.8rem;
+  padding-inline-start: 1.25rem;
+  max-inline-size: 47ch;
+  color: var(--muted);
+}
+
+.legal li + li { margin-block-start: 0.6rem; }
+.legal li::marker { color: var(--gold); }
+.legal strong { color: var(--ink); font-weight: 650; }
+
+a { color: var(--gold); }
+a:hover { color: var(--gold-light); }
+
+.back {
+  margin-block-start: clamp(2.5rem, 8vw, 4rem);
+  padding-block-start: 1.2rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.site-links {
+  margin-block-start: clamp(2.5rem, 8vw, 4rem);
+  padding-block-start: 1.2rem;
+  border-block-start: 1px solid var(--line);
+  color: var(--muted);
+}
