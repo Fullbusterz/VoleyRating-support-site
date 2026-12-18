@@ -14,6 +14,9 @@ dist/index.html      la página de soporte (contacto + preguntas frecuentes)
 dist/privacidad.html la política de privacidad (castellano)
 dist/privacitat.html  la política de privacidad (català)
 dist/privacy.html     la política de privacidad (English)
+dist/borrar-cuenta.html    cómo borrar la cuenta (castellano)
+dist/esborrar-compte.html  cómo borrar la cuenta (català)
+dist/delete-account.html   cómo borrar la cuenta (English)
 dist/styles.css    los estilos
 dist/icon.png      el icono de la app, usado como favicon y cabecera
 .openai/hosting.json  configuración del despliegue
@@ -49,6 +52,7 @@ paso de compilacion que ejecutar antes.
 - **Queda decidir dos cosas del texto:** si se identifica al responsable del
   tratamiento con nombre y apellidos, que es lo que pide el RGPD y hoy solo
   figura como «un proyecto personal», y si se mantiene la edad mínima de 14 años.
-- **La app todavía no permite borrar la cuenta desde dentro.** La política ofrece
-  la vía por correo, pero Google Play exige además la opción dentro de la app
-  para cualquier app que permita crear cuenta.
+- **Borrado de cuenta resuelto.** La app ya permite borrar la cuenta desde dentro
+  (*Mi cuenta → Borrar mi cuenta*) y hay una página pública de solicitud de borrado
+  en los tres idiomas (`borrar-cuenta.html`, `esborrar-compte.html`,
+  `delete-account.html`), que es la URL que pide Google Play en Seguridad de los datos.
